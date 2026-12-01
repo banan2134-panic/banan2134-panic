@@ -2,7 +2,7 @@
 
 <!-- ===== ГЛАВНЫЙ АНИМИРОВАННЫЙ ЗАГОЛОВОК ===== -->
 <a href="https://github.com/banan2134">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2000&pause=700&color=FFC928&center=true&vCenter=true&width=900&height=80&lines=Hi%2C+I'm+banan2134_%3BInitializing+hardware+lab...%3BDesigning+custom+PCBs+%F0%9F%94%A7%3BSoldering+something+interesting+%E2%9A%A1%3BExploring+embedded+systems+%F0%9F%96%A5%EF%B8%8F%3BTurning+ideas+into+hardware+%F0%9F%92%A1%3BSYSTEM+STATUS%3A+ONLINE+%E2%9C%85" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=1800&pause=600&color=FFC928&center=true&vCenter=true&width=900&height=80&lines=Hi%2C+I'm+banan2134_%3BInitializing+hardware+lab...%3BDesigning+custom+PCBs+%F0%9F%94%A7%3BSoldering+something+interesting+%E2%9A%A1%3BExploring+embedded+systems+%F0%9F%96%A5%EF%B8%8F%3BTurning+ideas+into+hardware+%F0%9F%92%A1%3BSYSTEM+STATUS%3A+ONLINE+%E2%9C%85" alt="Typing SVG" />
 </a>
 
 <!-- ===== СТАТУС-ПАНЕЛЬ ===== -->
@@ -12,20 +12,68 @@
 
 <br/><br/>
 
-<!-- ===== РАЗДЕЛИТЕЛЬ ===== -->
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
 
-<!-- ===== ПОДЗАГОЛОВОК ===== -->
 <h3>
   <code>PCB DESIGN</code> · <code>ELECTRONICS</code> · <code>HARDWARE</code> · <code>SOFTWARE</code>
 </h3>
 
 <br/>
 
-<!-- ===== КРАСИВАЯ SVG-АНИМАЦИЯ "ПЕЧАТНАЯ ПЛАТА" (из assets/pcb-hero.svg) ===== -->
-<img src="https://raw.githubusercontent.com/banan2134/banan2134-panic/main/assets/pcb-hero.svg" alt="PCB Hero" width="900" />
+</div>
 
-<br/><br/>
+<!-- ===== ASCII-ПЛАТА (обычный <pre>, GitHub рендерит всегда) ===== -->
+<table align="center">
+<tr>
+<td bgcolor="#0d1117">
+
+<pre>
+<code>┌──────────────────────────────────────────────────────────────────────────────┐
+│  [HW_LAB] : banan2134_                                          ● ONLINE    │
+├──────────────────────────────────────────────────────────────────────────────┤
+│                                                                              │
+│   ┌─────┐      ┌─────┐      ┌─────┐      ┌─────┐      ┌─────┐               │
+│   │ ▓▓▓ │──────│ ▓▓▓ │──────│ ▓▓▓ │──────│ ▓▓▓ │──────│ ▓▓▓ │──┐            │
+│   └──┬──┘      └──┬──┘      └──┬──┘      └──┬──┘      └──┬──┘  │            │
+│      │            │            │            │            │     │            │
+│      │    ┌───────┴────────────┴────────────┴────────────┘     │            │
+│      │    │                                                    │            │
+│   ┌──┴────┴──┐                                          ┌──────┴──┐         │
+│   │  ██████  │         ┌────────────────────┐          │  ▓▓▓▓▓  │         │
+│   │  ██░░██  │         │                    │          │  ▓▓▓▓▓  │         │
+│   │  ██░░██  │─────────│   banan2134-PANIC  │──────────│  ▓▓▓▓▓  │         │
+│   │  ██████  │         │   HARDWARE  LAB    │          │  ▓▓▓▓▓  │         │
+│   └────┬─────┘         └─────────┬──────────┘          └────┬────┘         │
+│        │                         │                          │              │
+│        │    ┌────────────────────┴────────────────────┐     │              │
+│        │    │                                          │     │              │
+│   ┌────┴────┴──┐                                ┌──────┴─────┴──┐          │
+│   │  ░░░░░░░░  │                                │  ░░░░░░░░░░   │          │
+│   │  ░░ LED ░░ │                                │  ░░ POWER ░░  │          │
+│   │  ░░░░░░░░  │                                │  ░░░░░░░░░░   │          │
+│   └────────────┘                                └───────────────┘          │
+│                                                                              │
+│   [●] LED1   [●] LED2   [●] LED3   [●] TX   [●] RX   [●] GND               │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+     ┌─ BOOT SEQUENCE ─────────────────────────────────────────┐
+     │ [ OK ] power rail 3.3V ...................... STABLE    │
+     │ [ OK ] power rail 5.0V ...................... STABLE    │
+     │ [ OK ] mcu handshake ........................ PASSED    │
+     │ [ OK ] pcb trace check ...................... PASSED    │
+     │ [ >> ] loading firmware ..................... 100%      │
+     │ [ !! ] ALL SYSTEMS GO — HARDWARE LAB ONLINE             │
+     └─────────────────────────────────────────────────────────┘
+</code></pre>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<div align="center">
 
 <!-- ===== ТЕХНОЛОГИЧЕСКИЙ СТЕК ===== -->
 <h3>⚡ Tech Arsenal</h3>
@@ -51,7 +99,6 @@
 
 <br/>
 
-<!-- ===== ФУТЕР ===== -->
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
 
 <p>
