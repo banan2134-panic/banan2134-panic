@@ -1,108 +1,37 @@
-<div align="center">
-
-<!-- ============ HEADER ============ -->
-<a href="https://github.com/banan2134">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=1800&pause=600&color=FFC928&center=true&vCenter=true&width=900&height=80&lines=Hi%2C+I'm+banan2134_%3BInitializing+hardware+lab...%3BDesigning+custom+PCBs+%F0%9F%94%A7%3BSoldering+something+interesting+%E2%9A%A1%3BExploring+embedded+systems+%F0%9F%96%A5%EF%B8%8F%3BTurning+ideas+into+hardware+%F0%9F%92%A1%3BSYSTEM+STATUS%3A+ONLINE+%E2%9C%85" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/STATUS-ONLINE-FFC928?style=for-the-badge&labelColor=1a1a1a&logo=statuspage&logoColor=FFC928" />
-<img src="https://img.shields.io/badge/FOCUS-HARDWARE%20LAB-FFC928?style=for-the-badge&labelColor=1a1a1a&logo=espressif&logoColor=FFC928" />
-<img src="https://img.shields.io/badge/MODE-BUILDING-FFC928?style=for-the-badge&labelColor=1a1a1a&logo=gnometerminal&logoColor=FFC928" />
-<img src="https://img.shields.io/badge/STACK-C%20%2F%20C%2B%2B%20%2F%20PY-FFC928?style=for-the-badge&labelColor=1a1a1a&logo=python&logoColor=FFC928" />
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
-
-<h3>
-  <code>PCB DESIGN</code> · <code>ELECTRONICS</code> · <code>HARDWARE</code> · <code>SOFTWARE</code>
-</h3>
-
-<p><i>Turning coffee into traces, traces into boards, boards into ideas.</i></p>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/banan2134/banan2134-panic/main/assets/pcb-hero.svg" alt="PCB Hero" width="900" />
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
-
-</div>
-
-<!-- ============ BOOT SEQUENCE ============ -->
-<div align="center">
-
-<h3>🖥️ Boot Sequence</h3>
-
-<details>
-<summary><b>▶ Click to expand boot log</b></summary>
-
-<br/>
-
-```bash
-$ ./boot --mode hardware-lab --user banan2134
-[ OK ] BIOS .......................... v2.134
-[ OK ] CPU ........................... STM32H7 @ 480MHz
-[ OK ] RAM ........................... 1024 KB
-[ OK ] FLASH ......................... 2048 KB
-[ OK ] power rail 3.3V ............... STABLE
-[ OK ] power rail 5.0V ............... STABLE
-[ OK ] mcu handshake ................. PASSED
-[ OK ] pcb trace check ............... PASSED
-[ OK ] soldering iron temp .......... 350°C
-[ OK ] flux level .................... 87%
-[ OK ] component inventory .......... OK
-[ >> ] loading firmware .............. 100%
-[ >> ] initializing displays ......... OK
-[ >> ] initializing sensors .......... OK
-[ >> ] mounting filesystem ........... OK
-[ !! ] ALL SYSTEMS GO — HARDWARE LAB ONLINE
-$ _
-</details>
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" /></div><!-- ============ TECH ARSENAL ============ --><div align="center"><h3>⚡ Tech Arsenal</h3><p> <img src="https://img.shields.io/badge/KiCad-FFC928?style=for-the-badge&logo=kicad&logoColor=1a1a1a" /> <img src="https://img.shields.io/badge/Altium-FFC928?style=for-the-badge&logo=altiumdesigner&logoColor=1a1a1a" /> <img src="https://img.shields.io/badge/EasyEDA-FFC928?style=for-the-badge&logo=easyeda&logoColor=1a1a1a" /> <img src="https://img.shields.io/badge/LTspice-FFC928?style=for-the-badge&logo=ltspice&logoColor=1a1a1a" /> <img src="https://img.shields.io/badge/Proteus-FFC928?style=for-the-badge&logo=proteus&logoColor=1a1a1a" /> </p><p> <img src="https://img.shields.io/badge/C-FFC928?style=for-the-badge&logo=c&logoColor=1a1a1a" /> <img src="https://img.shields.io/badge/C++-FFC928?style=for-the-badge&logo=cplusplus&logoColor=1a1a1a" /> <img src="https://img.shields.io/badge/Python-FFC928?style=for-the-badge&logo=python&logoColor=1a1a1a" /> <img src="https://img.shields.io/badge/Rust-FFC928?style=for-the-badge&logo=rust&logoColor=1a1a1a" /> <img src="https://img.shields.io/badge/ASM-FFC928?style=for-the-badge&logo=assemblyscript&logoColor=1a1a1a" /> </p><p> <img src="https://img.shields.io/badge/Arduino-FFC928?style=for-the-badge&logo=arduino&logoColor=1a1a1a" /> <img src="https://img.shields.io/badge/ESP32-FFC928?style=for-the-badge&logo=espressif&logoColor=1a1a1a" /> <img src="https://img.shields.io/badge/STM32-FFC928?style=for-the-badge&logo=stmicroelectronics&logoColor=1a1a1a" /> <img src="https://img.shields.io/badge/Raspberry%20Pi-FFC928?style=for-the-badge&logo=raspberrypi&logoColor=1a1a1a" /> <img src="https://img.shields.io/badge/PlatformIO-FFC928?style=for-the-badge&logo=platformio&logoColor=1a1a1a" /> </p><p> <img src="https://img.shields.io/badge/Git-FFC928?style=for-the-badge&logo=git&logoColor=1a1a1a" /> <img src="https://img.shields.io/badge/Linux-FFC928?style=for-the-badge&logo=linux&logoColor=1a1a1a" /> <img src="https://img.shields.io/badge/Bash-FFC928?style=for-the-badge&logo=gnubash&logoColor=1a1a1a" /> <img src="https://img.shields.io/badge/Docker-FFC928?style=for-the-badge&logo=docker&logoColor=1a1a1a" /> <img src="https://img.shields.io/badge/VS%20Code-FFC928?style=for-the-badge&logo=visualstudiocode&logoColor=1a1a1a" /> </p>
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" /></div><!-- ============ STATS ============ --><div align="center"><h3>📊 GitHub Stats</h3>
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=banan2134&show_icons=true&theme=dark&bg_color=0d1117&title_color=FFC928&icon_color=FFC928&text_color=c9d1d9&border_color=FFC928&border_radius=12" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=banan2134&layout=compact&theme=dark&bg_color=0d1117&title_color=FFC928&text_color=c9d1d9&border_color=FFC928&border_radius=12" />
-
-
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=banan2134&theme=dark&background=0d1117&border=FFC928&stroke=FFC928&ring=FFC928&fire=FFC928&currStreakLabel=FFC928&sideLabels=c9d1d9&dates=c9d1d9" />
-
-
-
-<img src="https://github-profile-trophy.vercel.app/?username=banan2134&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=15&margin-h=15" />
-
-
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=banan2134&bg_color=0d1117&color=FFC928&line=FFC928&point=00FF88&area=true&hide_border=true" width="100%" />
-
-
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" /></div><!-- ============ SNAKE ============ --><div align="center"><h3>🐍 Contribution Snake</h3>
-<picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/banan2134/banan2134-panic/output/github-contribution-grid-snake-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/banan2134/banan2134-panic/output/github-contribution-grid-snake.svg" /> <img alt="github-snake" src="https://raw.githubusercontent.com/banan2134/banan2134-panic/output/github-contribution-grid-snake-dark.svg" width="100%" /> </picture>
-
-
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" /></div><!-- ============ PROJECTS ============ --><div align="center"><h3>🚀 Featured Projects</h3>
-<a href="https://github.com/banan2134/banan2134-panic"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=banan2134&repo=banan2134-panic&theme=dark&bg_color=0d1117&title_color=FFC928&icon_color=FFC928&text_color=c9d1d9&border_color=FFC928&border_radius=12" /> </a> <a href="https://github.com/banan2134/banan2134"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=banan2134&repo=banan2134&theme=dark&bg_color=0d1117&title_color=FFC928&icon_color=FFC928&text_color=c9d1d9&border_color=FFC928&border_radius=12" /> </a>
-
-
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" /></div><!-- ============ QUOTE ============ --><div align="center"><h3>💭 Daily Quote</h3>
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
-
-
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" /></div><!-- ============ FOOTER ============ --><div align="center"><h3>📡 Connect</h3>
-<a href="https://t.me/Banan2134"> <img src="https://img.shields.io/badge/Telegram-FFC928?style=for-the-badge&logo=telegram&logoColor=1a1a1a" /> </a> <a href="https://github.com/banan2134"> <img src="https://img.shields.io/badge/GitHub-FFC928?style=for-the-badge&logo=github&logoColor=1a1a1a" /> </a>
-
-
-
-<p><i>「 Hardware is the body, software is the soul 」</i></p>
-<img src="https://komarev.com/ghpvc/?username=banan2134&label=PROFILE%20VISITS&color=FFC928&style=for-the-badge" />
-
-
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" /><p> <sub>Made with ⚡ by <b>banan2134</b> · © 2026</sub> </p></div> ```
+<svg width="900" height="220" viewBox="0 0 900 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/><stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="tr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFC928" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#FFC928" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FFC928" stop-opacity="0.1"/>
+    </linearGradient>
+    <filter id="g"><feGaussianBlur stdDeviation="4"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="900" height="220" rx="12" fill="url(#bg)" stroke="#FFC928" stroke-width="1" stroke-opacity="0.3"/>
+  <g stroke="#FFC928" stroke-opacity="0.05"><line x1="0" y1="55" x2="900" y2="55"/><line x1="0" y1="110" x2="900" y2="110"/><line x1="0" y1="165" x2="900" y2="165"/><line x1="225" y1="0" x2="225" y2="220"/><line x1="450" y1="0" x2="450" y2="220"/><line x1="675" y1="0" x2="675" y2="220"/></g>
+  <g stroke="#FFC928" stroke-width="1.5" fill="none" opacity="0.6">
+    <path d="M 30 40 H 200 L 220 60 H 400"/><path d="M 30 90 H 150 L 170 110 H 350 L 380 90 H 500"/>
+    <path d="M 30 150 H 250 L 280 180 H 500"/><path d="M 550 40 H 700 L 720 20 H 870"/>
+    <path d="M 550 100 H 800"/><path d="M 550 150 H 650 L 680 180 H 870"/>
+    <path d="M 200 40 V 100"/><path d="M 400 60 V 140"/><path d="M 500 90 V 180"/><path d="M 700 40 V 100"/><path d="M 800 100 V 180"/>
+  </g>
+  <g filter="url(#g)">
+    <circle cx="200" cy="60" r="4" fill="#FFC928"><animate attributeName="opacity" values="0.3;1;0.3" dur="1.5s" repeatCount="indefinite"/></circle>
+    <circle cx="400" cy="60" r="4" fill="#FFC928"><animate attributeName="opacity" values="1;0.3;1" dur="1.5s" repeatCount="indefinite"/></circle>
+    <circle cx="500" cy="90" r="4" fill="#FFC928"><animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="700" cy="40" r="4" fill="#FFC928"><animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/></circle>
+  </g>
+  <g transform="translate(430, 85)">
+    <rect x="0" y="0" width="80" height="60" rx="4" fill="#1a1a1a" stroke="#FFC928" stroke-width="1.5"/>
+    <g fill="#FFC928"><rect x="8" y="-4" width="6" height="4"/><rect x="20" y="-4" width="6" height="4"/><rect x="32" y="-4" width="6" height="4"/><rect x="44" y="-4" width="6" height="4"/><rect x="56" y="-4" width="6" height="4"/><rect x="68" y="-4" width="6" height="4"/><rect x="8" y="60" width="6" height="4"/><rect x="20" y="60" width="6" height="4"/><rect x="32" y="60" width="6" height="4"/><rect x="44" y="60" width="6" height="4"/><rect x="56" y="60" width="6" height="4"/><rect x="68" y="60" width="6" height="4"/></g>
+    <text x="40" y="30" text-anchor="middle" fill="#FFC928" font-family="Fira Code" font-size="10" font-weight="700">banan</text>
+    <text x="40" y="45" text-anchor="middle" fill="#FFC928" font-family="Fira Code" font-size="8" opacity="0.7">2134</text>
+  </g>
+  <g filter="url(#g)"><circle cx="100" cy="200" r="5" fill="#00FF88"><animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite"/></circle><circle cx="130" cy="200" r="5" fill="#FFC928"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.3s" repeatCount="indefinite"/></circle><circle cx="160" cy="200" r="5" fill="#FF3355"><animate attributeName="opacity" values="1;0.2;1" dur="0.8s" repeatCount="indefinite"/></circle></g>
+  <text x="30" y="205" fill="#FFC928" font-family="Fira Code" font-size="10" opacity="0.6">[HW_LAB]</text>
+  <text x="870" y="205" text-anchor="end" fill="#00FF88" font-family="Fira Code" font-size="10">● ONLINE</text>
+  <rect x="0" y="0" width="900" height="2" fill="url(#tr)"><animate attributeName="x" values="-900;900" dur="4s" repeatCount="indefinite"/></rect>
+</svg>
