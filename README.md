@@ -27,10 +27,7 @@
 <tr>
 <td bgcolor="#0d1117">
 
-<pre>
-<code>
 
-</code></pre>
 
 </td>
 </tr>
